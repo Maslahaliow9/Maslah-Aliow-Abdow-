@@ -1,0 +1,17 @@
+# Maslah Aliow Abdow
+
+> Kenyan researcher, founder and freelancer building useful digital products in education, software and entrepreneurship.
+
+Official site: https://maslah-aliow-abdow.maslahaliow9.workers.dev/
+LinkedIn: https://www.linkedin.com/in/maslah-aliow-abdow-7258a2392
+GitHub: https://github.com/Maslahaliow9
+Upwork: https://www.upwork.com/freelancers/~0198f79a68316299e5
+
+## Projects
+- [Maslah Kozi](https://maslah-kozi.maslahaliow9.workers.dev/): KCSE career guide: mean grade, cluster points and courses for Kenyan students.
+- [Duka Debt](https://duka-debt.maslahaliow9.workers.dev/): Debt tracking app for shops and small businesses.
+- [Maslah Academy AI](https://maslah-academy.maslahaliow9.workers.dev/): AI study assistant for KCSE English literature setbooks.
+- [Maslah Library](https://maslah-shelf.maslahaliow9.workers.dev/): Online shelf of practical guides, prompts and workbooks.
+
+## Education
+- Takaba Boys' Senior School, Kenya
