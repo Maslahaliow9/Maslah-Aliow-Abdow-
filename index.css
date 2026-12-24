@@ -36,9 +36,9 @@ blockquote{margin:24px 0;padding:4px 0 4px 20px;border-left:5px solid var(--gold
 .ticks{margin:12px 0 0;padding:0;list-style:none}.ticks li{padding:9px 0;border-bottom:1px solid var(--line);font-weight:600}.ticks li:last-child{border:0}.ticks li::before{content:"✓";color:#007a4a;font-weight:900;margin-right:10px}
 .lead{color:var(--mut);max-width:40em}.res{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px 48px;margin-top:28px}.res div{border-top:3px solid var(--navy);padding-top:14px}.res p{margin:6px 0 0;color:var(--mut)}
 .cta{background:var(--navy);color:#fff;border-radius:32px;padding:56px 24px;text-align:center}.cta h2{color:#fff}.cta p{color:#dbe4ff}.cta .row{justify-content:center}.cta .cv{margin:28px 0 0}.cta .cv a{color:var(--gold);font-weight:800}
-footer{background:var(--blue);color:#fff;text-align:center;padding:52px 0 40px}footer h4{margin:0 0 18px;font-size:1.2rem;font-weight:900}
-.ic{display:flex;justify-content:center;flex-wrap:wrap;gap:16px;margin:0 0 36px}.ic a{display:grid;place-items:center;width:52px;height:52px;border-radius:50%}.ic a:hover{background:#ffffff33}.ic img{width:32px;height:32px;filter:invert(1)}
-.fl{margin:8px auto;border-radius:24px}.lk{display:flex;justify-content:center;flex-wrap:wrap;gap:8px 24px;margin:20px 0 32px;font-weight:800}.lk a{text-decoration:none}.lk a:hover{color:var(--gold)}.cp{font-size:.85rem}
+footer{background:var(--blue);color:#fff;text-align:center;padding:52px 0 40px}footer h4{margin:0 0 12px;font-size:1.05rem;font-weight:800}
+.ic{display:flex;justify-content:center;flex-wrap:wrap;gap:8px;margin:0 auto 28px;max-width:420px}.ic a{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;background:#ffffff1f}.ic a:hover{background:#ffffff40}.ic img{width:18px;height:18px;filter:invert(1)}
+.fl{margin:8px auto;border-radius:24px}.lk{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 20px;margin:16px 0 26px;font-weight:700;font-size:.9rem}.lk a{text-decoration:none}.lk a:hover{color:var(--gold)}.cp{font-size:.78rem}
 @media(max-width:900px){.nl{display:none}.bg{display:grid}#mn.o{display:block}nav .hire{margin-right:-4px}.lg{font-size:1rem}
 .cards,.two,.boxes{grid-template-columns:minmax(0,1fr)}.two{gap:32px}}
 @media(max-width:700px){
